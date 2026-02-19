@@ -10,21 +10,13 @@ This is a React Native event management app that allows users to view, register,
 - View registered event details
 - Submit feedback for events
 
-## Screenshots
-![WhatsApp Image 2025-01-14 at 02 17 16_99d0816a](https://github.com/user-attachments/assets/a8812526-1432-4e9f-9e46-5ede6867b278)
-
-![WhatsApp Image 2025-01-14 at 02 17 16_8000aacb](https://github.com/user-attachments/assets/c4be0e88-e24d-4e26-829f-ec751c0edc42)
-
-![WhatsApp Image 2025-01-14 at 02 17 15_27f09e92](https://github.com/user-attachments/assets/7e6b9580-0e61-48a5-a5d0-4ec5d14b8e12)
-
-![WhatsApp Image 2025-01-14 at 02 17 16_d14f0481](https://github.com/user-attachments/assets/c1342733-8127-45c5-9742-7ba1409f86c5)
 
 ## Installation
 
 1. Clone the repository:
 
 ```sh
-git clone https://github.com/HamzaJZaidi/event-management-app.git
+git clone https://github.com/chinmoybuzz/EventManagementMobile.git
 cd event-management-app
 ```
 
@@ -81,6 +73,3 @@ npx expo start
 
 Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
 
-## License
-
-This project is licensed under the MIT License.
